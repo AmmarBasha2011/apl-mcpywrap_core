@@ -1,0 +1,20 @@
+{
+  "name": "mcpywrap_core",
+  "package": "mcpywrap-core",
+  "version": "1.0.0",
+  "title": "مكتبة mcpywrap_core — مكتبة mcpywrap_core للغة APL للغة APL",
+  "description": "مكتبة mcpywrap_core للغة APL. كلمات عربية للغة APL تلف حزمة mcpywrap_core.",
+  "entry": "mcpywrap_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mcpywrap-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mcpywrap_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mcpywrap_core"
+}
